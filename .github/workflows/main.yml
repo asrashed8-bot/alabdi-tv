@@ -11,7 +11,7 @@ jobs:
           java-version: '17'
       - uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.22.0'
+          flutter-version: '3.29.0'
       - run: rm -rf android ios
       - run: flutter clean
       - run: flutter pub get
